@@ -10,3 +10,6 @@ Trás a integração com vários tipos de banco de dados via os mais famosos ORM
 Sequelize
 Prisma
 TypeORM
+
+<img width="689" alt="image" src="https://github.com/henbatista/rastreamentoDeVeiculos/assets/85231417/0fcb682a-3ba2-4a59-8968-2b927bede0f0">
+
