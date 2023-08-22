@@ -13,3 +13,4 @@ TypeORM
 
 <img width="689" alt="image" src="https://github.com/henbatista/rastreamentoDeVeiculos/assets/85231417/0fcb682a-3ba2-4a59-8968-2b927bede0f0">
 
+### instalação `sudo npm install -g @nest/cli`
